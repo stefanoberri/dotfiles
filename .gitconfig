@@ -19,6 +19,7 @@
     co = checkout
     ci = commit
     st = status
+    sw = switch
     br = branch --sort=committerdate
 
     # pretty git log
@@ -31,7 +32,6 @@
     # Same as above, but with a diff stat instead of just names
     # (better for interactive use)
     stat = !git diff --stat $(git merge-base HEAD \"$REVIEW_BASE\")
-
 
     # Open all files changed since REVIEW_BASE in Vim tabs
     # Then, run fugitive's :Gdiff in each tab, and finally
